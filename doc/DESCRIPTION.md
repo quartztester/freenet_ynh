@@ -11,4 +11,4 @@ binds loopback and is never directly exposed.
 The node participates in the opennet: its public IP is announced to other
 peers, and it stores/relays encrypted data chosen by the network, not by you.
 Review your ISP's terms of service before running a public peer — see the
-README for details.
+pre-install notes for details.
